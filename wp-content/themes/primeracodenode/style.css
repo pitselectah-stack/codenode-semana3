@@ -1,0 +1,16 @@
+/*
+Theme Name: primera plantilla codenode
+Theme URI: 
+Author: piter
+Author URI: https://wordpress.org
+Description: primera plantilla para wordpress
+Version: 1.0
+*/
+h1 {
+    color: red;
+    text-align: center;
+}
+
+.p {
+    color: blue;
+}
